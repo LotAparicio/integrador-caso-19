@@ -60,7 +60,7 @@ Final del consolidado con «✅ aviso enviado» para cada proveedor y el aviso i
 
 ![P8: avisos por proveedor](capturas/2.png)
 
-**Cómo se midió P11 (para repetirla):** en una rama `prueba-500` se reemplazó `flujo/lotes.csv` por el contenido de `flujo/lotes_500.csv` y se lanzó **Actions → Revision Diaria de Caducidades (Caso 19) → Run workflow** sobre esa rama con `fecha_referencia` = `2026-12-10`. La duración se tomó de los tiempos de inicio y fin que GitHub registra para el paso, el job y la corrida (en segundos enteros). Cuando exista el envío al proveedor (H1), se repetirá la prueba para incluirlo.
+**Cómo se midió P11 (para repetirla):** en una rama `prueba-500` se reemplazó `flujo/lotes.csv` por el contenido de `flujo/lotes_500.csv` y se lanzó **Actions → Revision Diaria de Caducidades (Caso 19) → Run workflow** sobre esa rama con `fecha_referencia` = `2026-12-10`. La duración se tomó de los tiempos de inicio y fin que GitHub registra para el paso, el job y la corrida (en segundos enteros). Resultado: corrida #11 (rama prueba-500), paso de revisión 3 s, job completo 14 s, aviso de Telegram enviado.
 
 ## 3. Revisión cruzada de código (`/flujo`)
 
